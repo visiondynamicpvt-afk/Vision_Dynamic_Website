@@ -36,5 +36,4 @@ export const assets = {
   support: image("service-247.jpeg", "Round-the-clock technical support", "24hr-C50JoWgT.jpeg"),
   social: image("hero-student-BCagbZBu.jpg", "Vision Dynamic digital services"),
 };
-export const introVideo =
-  "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260922_195107_ed3f055a-3a13-4a71-b743-e10310454246.mp4";
+export const introVideo = "/assets/intro-eye.mp4?v=cropped";
