@@ -29,9 +29,9 @@ const navigation = [
   { name: "Careers", to: "/careers" },
   { name: "Contact", to: "/contact" },
 ] as const;
-function Brand() {
+function Brand({ onClick }: { onClick?: () => void }) {
   return (
-    <Link to="/" className="brand" aria-label="Vision Dynamic home">
+    <Link to="/" className="brand" aria-label="Vision Dynamic home" onClick={onClick}>
       <SmartImage asset={assets.logo} className="brand-logo" width={80} height={80} eager />
       <span className="brand-name">
         Vision Dynamic<small>INNOVATION. BUILT TOGETHER.</small>
@@ -47,7 +47,23 @@ export function SiteShell({ children }: { children: ReactNode }) {
   const [cookieReady, setCookieReady] = useState(false);
   const menuRef = useRef<HTMLElement>(null);
   const menuButtonRef = useRef<HTMLButtonElement>(null);
+  const lenisRef = useRef<Lenis | null>(null);
   const pathname = useLocation({ select: (l) => l.pathname });
+  const scrollToHero = (immediate = false) => {
+    const instant = immediate || Boolean(reduced);
+    if (lenisRef.current) {
+      lenisRef.current.scrollTo(0, { immediate: instant, force: true });
+    }
+    window.scrollTo({ top: 0, behavior: instant ? "auto" : "smooth" });
+  };
+  const handleHomeClick = () => {
+    setMenu(false);
+    if (pathname === "/") {
+      scrollToHero(false);
+    } else {
+      window.requestAnimationFrame(() => scrollToHero(true));
+    }
+  };
   useEffect(() => {
     setMenu(false);
   }, [pathname]);
@@ -107,8 +123,10 @@ export function SiteShell({ children }: { children: ReactNode }) {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches)
       return () => window.removeEventListener("scroll", update);
     const lenis = new Lenis({ duration: 1.05, autoRaf: true });
+    lenisRef.current = lenis;
     return () => {
       lenis.destroy();
+      lenisRef.current = null;
       window.removeEventListener("scroll", update);
     };
   }, []);
@@ -141,12 +159,13 @@ export function SiteShell({ children }: { children: ReactNode }) {
         className={`navbar ${pathname === "/" ? "reference-navbar" : ""} ${scrolled ? "scrolled" : ""} ${menu ? "menu-open" : ""}`}
       >
         <div className="container nav-inner">
-          <Brand />
+          <Brand onClick={handleHomeClick} />
           <nav className="nav-links" aria-label="Main navigation">
             {navigation.map((n) => (
               <Link
                 key={n.to}
                 to={n.to}
+                onClick={n.to === "/" ? handleHomeClick : undefined}
                 className={
                   pathname === n.to || (n.to === "/work" && pathname.startsWith("/work/"))
                     ? "active"
@@ -204,6 +223,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
                     <Link
                       key={n.to}
                       to={n.to}
+                      onClick={n.to === "/" ? handleHomeClick : undefined}
                       className={`mobile-menu-link${isActive ? " is-active" : ""}`}
                       aria-current={isActive ? "page" : undefined}
                     >
@@ -290,7 +310,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
           </div>
           <div className="footer-grid">
             <div className="footer-brand-col">
-              <Brand />
+              <Brand onClick={handleHomeClick} />
               <p>
                 A digital & software studio in Kathmandu. Turning bold ideas into experiences that
                 make a difference.
