@@ -11,10 +11,9 @@ import {
   type MotionStyle,
   type MotionValue,
 } from "motion/react";
-import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { services } from "@/lib/site-data";
-import { SmartImage } from "./SmartImage";
 
 type ServiceItem = (typeof services)[number];
 
@@ -67,7 +66,7 @@ function ServiceDeckCard({
         </span>
       </div>
 
-      <div className={`deck-card-body${service.preview ? " has-media" : ""}`}>
+      <div className="deck-card-body">
         <span className="deck-card-ghost" aria-hidden="true">
           {num}
         </span>
@@ -86,20 +85,6 @@ function ServiceDeckCard({
             </ul>
           </div>
         </div>
-
-        {service.preview && (
-          <div className="deck-card-media">
-            <SmartImage
-              asset={service.preview}
-              className="deck-media-img"
-              width={720}
-              height={440}
-            />
-            {service.previewCaption && (
-              <span className="deck-media-caption">{service.previewCaption}</span>
-            )}
-          </div>
-        )}
       </div>
 
       <div className="deck-card-footer">
@@ -107,12 +92,6 @@ function ServiceDeckCard({
           Discuss {service.name}
           <ArrowRight size={15} />
         </Link>
-        {service.caseStudyTo && (
-          <Link to={service.caseStudyTo} className="deck-secondary-link">
-            Read case study
-            <ArrowUpRight size={15} />
-          </Link>
-        )}
       </div>
     </motion.article>
   );

@@ -33,6 +33,7 @@ export const assets = {
     "Hotel Grill Durbar website",
     "image-dsQzjjTK.png",
   ),
+  omsun: image("project-omsun.jpg", "Omsun solar solutions website"),
   support: image("service-247.jpeg", "Round-the-clock technical support", "24hr-C50JoWgT.jpeg"),
   social: image("hero-student-BCagbZBu.jpg", "Vision Dynamic digital services"),
 };

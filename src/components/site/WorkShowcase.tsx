@@ -31,10 +31,14 @@ function ProjectVisual({ project }: { project: ProjectItem }) {
             <span />
           </div>
           <div className="work-chrome-url">
-            <Globe size={12} aria-hidden="true" />
+            {isOngoing ? (
+              <Clock size={12} aria-hidden="true" />
+            ) : (
+              <Globe size={12} aria-hidden="true" />
+            )}
             <span>{project.domain}</span>
           </div>
-          <span className="work-status-chip is-live">
+          <span className={`work-status-chip${isOngoing ? " is-ongoing" : " is-live"}`}>
             <span className="work-status-dot" aria-hidden="true" />
             {project.status}
           </span>

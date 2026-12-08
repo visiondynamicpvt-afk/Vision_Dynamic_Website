@@ -111,11 +111,12 @@ export const projects: readonly ProjectItem[] = [
     id: "omsun",
     num: "02",
     title: "Omsun",
-    sector: "Digital Platform",
+    sector: "Solar & Clean Energy",
     category: "Full-Stack Build",
     year: "Ongoing",
     status: "In Progress",
     domain: "omsun · active build",
+    asset: assets.omsun,
     summary:
       "Continuing end-to-end design and full-stack engineering partnership with Omsun — actively building and iterating toward launch.",
     highlights: [
@@ -157,7 +158,7 @@ export const projects: readonly ProjectItem[] = [
     ],
     specs: [
       { label: "Client", value: "Omsun" },
-      { label: "Sector", value: "Digital Platform" },
+      { label: "Sector", value: "Solar & Clean Energy" },
       { label: "Scope", value: "Design & Full-Stack" },
       { label: "Status", value: "In Progress" },
     ],
@@ -170,9 +171,6 @@ export const services = [
     description:
       "Modern, responsive websites and web applications built with cutting-edge technologies.",
     deliverables: ["Responsive Websites", "Web Applications", "Full-Stack Engineering"],
-    preview: assets.project,
-    previewCaption: "Featured build · Hotel Grill Durbar",
-    caseStudyTo: "/work/hotel-grill-durbar" as const,
   },
   {
     name: "Mobile Apps",
