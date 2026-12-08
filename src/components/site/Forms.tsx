@@ -110,9 +110,9 @@ export function ContactSection({ standalone = false }: { standalone?: boolean } 
             >
               <MapPin />
               <span>
-                <small>CURRENT OFFICE</small>
-                Putalisadak, Kathmandu, Nepal
-                <small className="mt-1.5">REGISTERED OFFICE: BALAJU, KATHMANDU</small>
+                <small>CONTACT OFFICE</small>
+                Putalishadak, Kathmandu
+                <small className="mt-1.5">REGD. OFFICE: BALAJU-16, KATHMANDU</small>
               </span>
             </a>
           </div>
@@ -147,8 +147,8 @@ export function ContactSection({ standalone = false }: { standalone?: boolean } 
             <span className="contact-map-label">
               <MapPin size={15} aria-hidden="true" />
               <span>
-                Putalisadak, Kathmandu{" "}
-                <small className="contact-map-reg">· Registered Office: Balaju</small>
+                Contact office: Putalishadak, Kathmandu{" "}
+                <small className="contact-map-reg">· Regd. office: Balaju-16, Kathmandu</small>
               </span>
             </span>
             <a

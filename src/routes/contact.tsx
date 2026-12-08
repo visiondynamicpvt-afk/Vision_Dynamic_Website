@@ -6,7 +6,7 @@ export const Route = createFileRoute("/contact")({
   head: () =>
     pageHead(
       "Contact | Vision Dynamic",
-      "Contact Vision Dynamic in Putalisadak, Kathmandu (Registered Office: Balaju) for web design, software development and digital services.",
+      "Contact Vision Dynamic — Contact office: Putalishadak, Kathmandu (Regd. office: Balaju-16, Kathmandu) for web design, software development and digital services.",
       "/contact",
     ),
   component: Page,

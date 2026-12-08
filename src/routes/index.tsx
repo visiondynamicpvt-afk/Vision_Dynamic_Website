@@ -39,7 +39,7 @@ export const Route = createFileRoute("/")({
               email: "info@visiondynamic.com.np",
               address: {
                 "@type": "PostalAddress",
-                streetAddress: "Putalisadak",
+                streetAddress: "Putalishadak",
                 addressLocality: "Kathmandu",
                 addressCountry: "NP",
               },

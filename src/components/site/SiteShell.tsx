@@ -385,9 +385,9 @@ export function SiteShell({ children }: { children: ReactNode }) {
                 >
                   <MapPin size={15} aria-hidden="true" />
                   <span>
-                    Putalisadak, Kathmandu, Nepal
+                    Contact office: Putalishadak, Kathmandu
                     <br />
-                    Registered Office: Balaju, Kathmandu
+                    Regd. office: Balaju-16, Kathmandu
                   </span>
                 </a>
               </div>

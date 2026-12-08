@@ -27,7 +27,7 @@ const policies = {
       ],
       [
         "Contact and updates",
-        "Vision Dynamic Pvt. Ltd., Putalisadak, Kathmandu, Nepal (Registered Office: Balaju, Kathmandu). Email info@visiondynamic.com.np or call +977-981-1130151. We may update this policy as our website and services evolve.",
+        "Vision Dynamic Pvt. Ltd. — Contact office: Putalishadak, Kathmandu (Regd. office: Balaju-16, Kathmandu). Email info@visiondynamic.com.np or call +977-981-1130151. We may update this policy as our website and services evolve.",
       ],
     ],
   },
