@@ -18,11 +18,11 @@ export const assets = {
     alt: "Vision Dynamic's sculptural VD monogram in a vertical glass architectural studio overlooking Kathmandu and the Himalayas",
   },
   logo: image("logo.png", "Vision Dynamic logo", "logo-CryIMLch.png"),
-  rajnish: image(
-    "team-rajnish.jpeg",
-    "Rajnish Chaudhary, CEO and Founder",
-    "rajnish-CWi7JnZ9.jpeg",
-  ),
+  rajnish: {
+    local: "/assets/team-rajnish.jpeg?v=2",
+    remote: "https://visiondynamic.com.np/assets/rajnish-CWi7JnZ9.jpeg",
+    alt: "Rajnish Chaudhary, CEO and Founder",
+  },
   pratik: image("team-pratik.jpeg", "Pratik Chaudhary, Co-Founder", "team-2.JPG-BxqyVGs6.jpeg"),
   sajan: image("team-sajan.webp", "Sajan Amatya, Project Manager", "IMG_1756-BS7HjwMv.PNG"),
   utsav: image("team-utsav.webp", "Utsav Shrestha, Backend Developer", "image-BIqeJhnY.png"),
