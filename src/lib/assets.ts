@@ -21,9 +21,13 @@ export const assets = {
   rajnish: {
     local: "/assets/team-rajnish.jpeg?v=2",
     remote: "https://visiondynamic.com.np/assets/rajnish-CWi7JnZ9.jpeg",
-    alt: "Rajnish Chaudhary, CEO and Founder",
+    alt: "Rajnish Chaudhary, CEO & Founder of Vision Dynamic Pvt. Ltd.",
   },
-  pratik: image("team-pratik.jpeg", "Pratik Chaudhary, Co-Founder", "team-2.JPG-BxqyVGs6.jpeg"),
+  pratik: image(
+    "team-pratik.jpeg",
+    "Pratik Chaudhary, Co-Founder & Lead Full Stack Developer at Vision Dynamic Pvt. Ltd.",
+    "team-2.JPG-BxqyVGs6.jpeg",
+  ),
   sajan: image("team-sajan.webp", "Sajan Amatya, Project Manager", "IMG_1756-BS7HjwMv.PNG"),
   utsav: image("team-utsav.webp", "Utsav Shrestha, Backend Developer", "image-BIqeJhnY.png"),
   aayush: image("team-aayush.jpeg", "Aayush Shrestha, BDE - Finance"),

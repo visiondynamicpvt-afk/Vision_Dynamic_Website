@@ -39,9 +39,10 @@ export function WhySection({ standalone = false }: { standalone?: boolean } = {}
             </Heading>
           </div>
           <p className="story-introduction">
-            Founded in 2022, Vision Dynamic brings thoughtful design and serious engineering
-            together. We’re your partners, from the first conversation to everything that comes
-            next.
+            Founded in 2022 by <strong>Rajnish Chaudhary</strong> (CEO &amp; Founder) and{" "}
+            <strong>Pratik Chaudhary</strong> (Co-Founder &amp; Lead Full Stack Developer), Vision
+            Dynamic Pvt. Ltd. brings thoughtful design and serious engineering together — partnering
+            with you from the first conversation to everything that comes next.
           </p>
         </div>
 
@@ -51,6 +52,7 @@ export function WhySection({ standalone = false }: { standalone?: boolean } = {}
               {founders.map((person, index) => (
                 <motion.figure
                   key={person.name}
+                  id={person.id}
                   className={`story-person${index === 1 ? " is-offset" : ""}`}
                   style={reduced ? {} : { y: index === 0 ? leftPortraitY : rightPortraitY }}
                   initial={false}
@@ -72,7 +74,9 @@ export function WhySection({ standalone = false }: { standalone?: boolean } = {}
                   </div>
                   <figcaption>
                     <strong>{person.name}</strong>
-                    <span>{person.role}</span>
+                    <span>
+                      {person.role} · {person.company}
+                    </span>
                   </figcaption>
                 </motion.figure>
               ))}

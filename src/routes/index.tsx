@@ -15,43 +15,18 @@ import {
 } from "@/components/site/Sections";
 import { ContactSection } from "@/components/site/Forms";
 import { pageHead } from "@/lib/seo";
+import { homeSchemaGraph } from "@/lib/schema";
 import { assets } from "@/lib/assets";
 import { team } from "@/lib/site-data";
 const description =
-  "Vision Dynamic delivers cutting-edge web design, software development, and digital marketing services. Elevate your business nationally and internationally with us.";
+  "Vision Dynamic Pvt. Ltd., founded by Rajnish Chaudhary and Pratik Chaudhary in Kathmandu, delivers web design, full-stack software development, and digital marketing services.";
 export const Route = createFileRoute("/")({
   head: () => ({
     ...pageHead("Vision Dynamic | Top Digital Agency & Web Design Company in Nepal", description),
     scripts: [
       {
         type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@graph": [
-            {
-              "@type": ["Organization", "LocalBusiness"],
-              "@id": "https://visiondynamic.com.np/#organization",
-              name: "Vision Dynamic Pvt. Ltd.",
-              url: "https://visiondynamic.com.np",
-              logo: "https://visiondynamic.com.np/assets/logo.png",
-              foundingDate: "2022",
-              telephone: "+9779811130151",
-              email: "info@visiondynamic.com.np",
-              address: {
-                "@type": "PostalAddress",
-                streetAddress: "Putalishadak",
-                addressLocality: "Kathmandu",
-                addressCountry: "NP",
-              },
-              geo: {
-                "@type": "GeoCoordinates",
-                latitude: 27.702183,
-                longitude: 85.3219886,
-              },
-            },
-            { "@type": "WebSite", name: "Vision Dynamic", url: "https://visiondynamic.com.np" },
-          ],
-        }),
+        children: JSON.stringify(homeSchemaGraph()),
       },
     ],
   }),

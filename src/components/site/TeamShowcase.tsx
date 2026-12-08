@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
+import { Link } from "@tanstack/react-router";
 import {
   AnimatePresence,
   motion,
@@ -154,8 +155,22 @@ export function TeamSection({ standalone = false }: { standalone?: boolean } = {
                 </Heading>
               </div>
               <p className="team-studio-lead">
-                {team.length} makers, builders, and problem-solvers. Scroll through the showcase or
-                click any portrait to meet the team behind every launch.
+                Led by <strong>Rajnish Chaudhary</strong> (CEO &amp; Founder) and{" "}
+                <strong>Pratik Chaudhary</strong> (Co-Founder &amp; Lead Full Stack Developer), our{" "}
+                {team.length} specialists at Vision Dynamic Pvt. Ltd. build and ship every launch.{" "}
+                {standalone && (
+                  <>
+                    Explore our{" "}
+                    <Link to="/about" className="underline underline-offset-4">
+                      company story
+                    </Link>{" "}
+                    or{" "}
+                    <Link to="/work" className="underline underline-offset-4">
+                      selected work
+                    </Link>
+                    .
+                  </>
+                )}
               </p>
             </div>
 
@@ -257,6 +272,7 @@ export function TeamSection({ standalone = false }: { standalone?: boolean } = {
                     return (
                       <motion.button
                         key={person.name}
+                        id={standalone ? person.id : undefined}
                         type="button"
                         className={`team-arc-card${isActive ? " is-active" : ""}`}
                         aria-label={`Spotlight ${person.name}, ${person.role}`}
@@ -335,7 +351,9 @@ export function TeamSection({ standalone = false }: { standalone?: boolean } = {
 
                     <div className="team-dossier-identity">
                       <h3>{activeMember.name}</h3>
-                      <p className="team-dossier-role">{activeMember.role}</p>
+                      <p className="team-dossier-role">
+                        {activeMember.role} · {activeMember.company}
+                      </p>
                     </div>
 
                     <blockquote className="team-dossier-quote">“{activeMember.quote}”</blockquote>

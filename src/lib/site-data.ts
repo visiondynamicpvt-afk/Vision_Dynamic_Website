@@ -229,26 +229,33 @@ export const benefits = [
   { name: "Client-Centric", icon: Heart, description: "Built with you, not just for you." },
 ];
 export type TeamMember = {
+  id: string;
   name: string;
   role: string;
+  company: string;
   category: string;
   asset: BrandAsset;
   initials: string;
+  bio: string;
   quote: string;
   specialties: readonly string[];
   email?: string;
   linkedin?: string;
+  github?: string;
   facebook?: string;
   instagram?: string;
 };
 
 export const team: readonly TeamMember[] = [
   {
+    id: "rajnish-chaudhary",
     name: "Rajnish Chaudhary",
     role: "CEO & Founder",
+    company: "Vision Dynamic Pvt. Ltd.",
     category: "Leadership",
     asset: assets.rajnish,
     initials: "RC",
+    bio: "CEO & Founder of Vision Dynamic Pvt. Ltd., leading studio vision, product strategy, and client partnerships in Kathmandu, Nepal.",
     quote:
       "At Vision Dynamic, our goal is to bridge the gap between imagination and reality. We build digital ecosystems that scale with your ambitions.",
     specialties: ["Studio Vision", "Product Strategy", "Client Partnerships"],
@@ -258,11 +265,14 @@ export const team: readonly TeamMember[] = [
     instagram: "https://www.instagram.com/_rajnishchaudhary_/",
   },
   {
+    id: "pratik-chaudhary",
     name: "Pratik Chaudhary",
-    role: "Co-Founder / Full Stack Developer",
+    role: "Co-Founder & Lead Full Stack Developer",
+    company: "Vision Dynamic Pvt. Ltd.",
     category: "Engineering",
     asset: assets.pratik,
     initials: "PC",
+    bio: "Co-Founder & Lead Full Stack Developer at Vision Dynamic Pvt. Ltd., architecting full-stack web applications, React and Node.js systems, and scalable cloud infrastructure.",
     quote:
       "Great software feels effortless on the surface because every layer underneath is engineered with discipline and clarity.",
     specialties: ["Full-Stack Architecture", "React & Node.js", "Cloud Systems"],
@@ -270,11 +280,14 @@ export const team: readonly TeamMember[] = [
     linkedin: "https://linkedin.com/in/pratik-chaudhary-web",
   },
   {
+    id: "sajan-amatya",
     name: "Sajan Amatya",
     role: "Project Manager / Frontend Lead",
+    company: "Vision Dynamic Pvt. Ltd.",
     category: "Management",
     asset: assets.sajan,
     initials: "SA",
+    bio: "Project Manager and Frontend Lead at Vision Dynamic Pvt. Ltd., guiding agile delivery and responsive frontend engineering.",
     quote:
       "Clear communication and thoughtful frontend craft turn complex roadmaps into launches our clients feel proud of.",
     specialties: ["Delivery Leadership", "Frontend Systems", "Agile Sprints"],
@@ -282,21 +295,27 @@ export const team: readonly TeamMember[] = [
     linkedin: "https://www.linkedin.com/in/sajan-amatya-web",
   },
   {
+    id: "aayush-shrestha",
     name: "Aayush Shrestha",
     role: "BDE - Finance",
+    company: "Vision Dynamic Pvt. Ltd.",
     category: "Business & Finance",
     asset: assets.aayush,
     initials: "AS",
+    bio: "Business Development Executive (Finance) at Vision Dynamic Pvt. Ltd., aligning financial strategy with client growth.",
     quote:
       "Sustainable growth starts with clear numbers, honest partnerships, and aligning every digital initiative with real business value.",
     specialties: ["Business Development", "Financial Strategy", "Client Growth"],
   },
   {
+    id: "utsav-shrestha",
     name: "Utsav Shrestha",
     role: "Backend Developer / Security Engineer",
+    company: "Vision Dynamic Pvt. Ltd.",
     category: "Engineering",
     asset: assets.utsav,
     initials: "US",
+    bio: "Backend Developer and Security Engineer at Vision Dynamic Pvt. Ltd., building resilient APIs and security-first backend architecture.",
     quote:
       "Resilient APIs, clean data models, and security-first engineering give growing businesses a foundation they can trust.",
     specialties: ["Backend APIs", "Application Security", "Database Design"],
@@ -304,11 +323,14 @@ export const team: readonly TeamMember[] = [
     linkedin: "https://www.linkedin.com/in/utsav-stha-b378b5259/",
   },
   {
+    id: "smith-himal",
     name: "Smith Himal",
     role: "Full Stack Developer",
+    company: "Vision Dynamic Pvt. Ltd.",
     category: "Engineering",
     asset: assets.smith,
     initials: "SH",
+    bio: "Full Stack Developer at Vision Dynamic Pvt. Ltd., building modern web applications and seamless API integrations.",
     quote:
       "Thoughtful engineering across frontend and backend turns ambitious ideas into fast, dependable digital products.",
     specialties: ["Full-Stack Engineering", "Web Applications", "API Integration"],
