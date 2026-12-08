@@ -1,27 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://visiondynamic.com.np/</loc>
-    <lastmod>2026-05-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://visiondynamic.com.np/privacy-policy</loc>
-    <lastmod>2026-05-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://visiondynamic.com.np/terms-of-service</loc>
-    <lastmod>2026-05-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://visiondynamic.com.np/cookie-policy</loc>
-    <lastmod>2026-05-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
+<url><loc>https://visiondynamic.com.np/</loc></url>
+<url><loc>https://visiondynamic.com.np/services</loc></url>
+<url><loc>https://visiondynamic.com.np/work</loc></url>
+<url><loc>https://visiondynamic.com.np/work/hotel-grill-durbar</loc></url>
+<url><loc>https://visiondynamic.com.np/about</loc></url>
+<url><loc>https://visiondynamic.com.np/team</loc></url>
+<url><loc>https://visiondynamic.com.np/careers</loc></url>
+<url><loc>https://visiondynamic.com.np/contact</loc></url>
+<url><loc>https://visiondynamic.com.np/privacy-policy</loc></url>
+<url><loc>https://visiondynamic.com.np/terms-of-service</loc></url>
+<url><loc>https://visiondynamic.com.np/cookie-policy</loc></url>
 </urlset>

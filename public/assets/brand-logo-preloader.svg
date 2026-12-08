@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="64 360 912 310" fill="none" role="img" aria-label="Vision Dynamic">
+  <defs>
+    <!-- Pixel-accurate slices of the real /assets/logo.png (1024x1024) -->
+    <clipPath id="vd-mark-clip">
+      <rect x="64" y="360" width="393" height="280" />
+    </clipPath>
+    <clipPath id="vd-vision-clip">
+      <rect x="457" y="360" width="519" height="152" />
+    </clipPath>
+    <clipPath id="vd-dynamic-clip">
+      <rect x="457" y="512" width="519" height="128" />
+    </clipPath>
+  </defs>
+
+  <!-- Subtle architectural hairline frame -->
+  <g id="bp-ring">
+    <line x1="84" y1="370" x2="956" y2="370" stroke="#0B2D5C" stroke-width="1.5" stroke-opacity="0.12" />
+  </g>
+
+  <!-- Exact real VD monogram rising smoothly bottom-to-top -->
+  <g id="bp-vertical" style="mix-blend-mode: multiply;">
+    <image
+      href="/assets/logo.png"
+      x="0"
+      y="0"
+      width="1024"
+      height="1024"
+      clip-path="url(#vd-mark-clip)"
+      preserveAspectRatio="xMidYMid meet"
+    />
+  </g>
+
+  <!-- Clean studio baseline rule spreading from center outward -->
+  <g id="bp-horizontal">
+    <rect x="84" y="646" width="872" height="2" rx="1" fill="#F47B20" fill-opacity="0.45" />
+  </g>
+
+  <!-- Minimal corner accent (no cluttered dots) -->
+  <g id="bp-details">
+    <rect x="506" y="644" width="28" height="6" rx="3" fill="#F47B20" />
+  </g>
+
+  <!-- Exact real VISION and DYNAMIC wordmark lines staggered in -->
+  <g id="bp-text" style="mix-blend-mode: multiply;">
+    <g>
+      <image
+        href="/assets/logo.png"
+        x="0"
+        y="0"
+        width="1024"
+        height="1024"
+        clip-path="url(#vd-vision-clip)"
+        preserveAspectRatio="xMidYMid meet"
+      />
+    </g>
+    <g>
+      <image
+        href="/assets/logo.png"
+        x="0"
+        y="0"
+        width="1024"
+        height="1024"
+        clip-path="url(#vd-dynamic-clip)"
+        preserveAspectRatio="xMidYMid meet"
+      />
+    </g>
+  </g>
+</svg>
